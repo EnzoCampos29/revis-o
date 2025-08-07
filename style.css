@@ -1,0 +1,29 @@
+*{
+    background-color: darkgray;
+}
+
+div{
+    background-color: antiquewhite;
+    padding: 80px;
+    width: 600px;
+    max-width: 600px;
+    margin-inline: auto;
+    margin-block: 50px;
+    border-radius: 50px;
+}
+
+h1, h2{
+    text-align: center;
+    border-radius: 5px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+ol, ul{
+    border-radius: 10px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+img{
+    width: 600px;
+    border-radius: 15px;
+}
